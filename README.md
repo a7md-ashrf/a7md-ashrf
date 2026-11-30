@@ -3,8 +3,7 @@
 <hr/>
 
 <div data-importer="stats" align="center">
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=Ibrahim-Khaled
-  &show_icons=true&locale=en&layout=compact" alt="a7md-ashrf" />
+<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=a7md-ashrf&show_icons=true&locale=en&layout=compact" alt="a7md-ashrf" />
 
 </div>
 
