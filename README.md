@@ -3,11 +3,9 @@
 <hr/>
 
 <div data-importer="stats" align="center">
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ibrahem-khaled&show_icons=true&locale=en&layout=compact" alt="ibrahem-khaled" /></p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=a7md-ashrf&show_icons=true&locale=en&layout=compact" alt="a7md-ashrf" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ibrahem-khaled&show_icons=true&locale=en" alt="ibrahem-khaled" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ibrahem-khaled&" alt="ibrahem-khaled" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=a7md-ashrf&show_icons=true&locale=en" alt="a7md-ashrf" /></p>
 </div>
 
 <div align="center">
